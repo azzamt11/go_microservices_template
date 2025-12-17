@@ -1,0 +1,85 @@
+version: '3.8'
+
+services:
+  # --- PostgreSQL Database ---
+  postgres_db:
+    image: postgres:14-alpine
+    container_name: postgres_db
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      # Optional: To run initial schema/data scripts
+      # - ./db_init:/docker-entrypoint-initdb.d
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # --- Content Service ---
+  main_service:
+    build:
+      context: ./src/main_service
+      dockerfile: Dockerfile
+    container_name: main_service
+    ports:
+      - "${MAIN_SERVICE_PORT_HOST}:${MAIN_SERVICE_PORT}"
+    environment:
+      SERVICE_PORT: ${MAIN_SERVICE_PORT}
+      DB_HOST: ${POSTGRES_HOST}
+      DB_PORT: ${POSTGRES_PORT}
+      DB_USER: ${POSTGRES_USER}
+      DB_PASSWORD: ${POSTGRES_PASSWORD}
+      DB_NAME: ${POSTGRES_DB}
+      JWT_SECRET: ${JWT_SECRET}
+    # 👇 VOLUME BIND MOUNT FOR CONTENT SERVICE UPLOADS
+    volumes:
+      # HOST_PATH:CONTAINER_PATH
+      - ./main_service_uploads:/app/public/uploads 
+      - ./main_service_videos:/app/public/videos
+    depends_on:
+      postgres_db:
+        condition: service_healthy # Wait for DB to be healthy
+      
+  # --- Order Service ---
+  order_service:
+    build:
+      context: ./src/order_service
+      dockerfile: Dockerfile
+    container_name: order_service
+    ports:
+      - "8081:${ORDER_SERVICE_PORT}"
+    environment:
+      SERVICE_PORT: ${ORDER_SERVICE_PORT}
+      DB_HOST: ${POSTGRES_HOST}
+      DB_PORT: ${POSTGRES_PORT}
+      DB_USER: ${POSTGRES_USER}
+      DB_PASSWORD: ${POSTGRES_PASSWORD}
+      DB_NAME: ${POSTGRES_DB}
+      JWT_SECRET: ${JWT_SECRET} # Added missing JWT_SECRET
+    # 👇 ADDED VOLUME BIND MOUNT FOR ORDER SERVICE UPLOADS
+    volumes:
+      # This links the local 'order_service_uploads' folder to the container's upload path.
+      - ./order_service_uploads:/app/public/uploads 
+    depends_on:
+      postgres_db:
+        condition: service_healthy # Wait for DB to be healthy
+
+  # --- NEW: Database Adminer Tool ---
+  db_admin:
+    image: adminer:latest
+    container_name: db_admin
+    # Expose Adminer on port 8090
+    ports:
+      - "8090:8080"
+    depends_on:
+      postgres_db:
+        condition: service_healthy
+
+volumes:
+  postgres_data:

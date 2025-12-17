@@ -1,0 +1,536 @@
+
+infinix@INBook_X1 MINGW64 ~
+$ chmod +x backup.sh
+chmod: cannot access 'backup.sh': No such file or directory
+
+infinix@INBook_X1 MINGW64 ~
+$ dir
+3D\ Objects        IntelGraphicsProfiles                                                                         Pictures           azzam
+Android            Links                                                                                         Postman\ Agent     bin-mahfudz
+AppData            Local\ Settings                                                                               PrintHood          bin_mahfudz_dashboard
+Application\ Data  Music                                                                                         Recent             flutter
+Contacts           My\ Documents                                                                                 Saved\ Games       go
+Cookies            NTUSER.DAT                                                                                    Searches           miktex-console.lock
+Desktop            NTUSER.DAT{d3494c6a-8d43-11f0-989f-d3f5f1b09fe0}.TM.blf                                       SendTo             npg
+Documents          NTUSER.DAT{d3494c6a-8d43-11f0-989f-d3f5f1b09fe0}.TMContainer00000000000000000001.regtrans-ms  Start\ Menu        ntuser.dat.LOG1
+Downloads          NTUSER.DAT{d3494c6a-8d43-11f0-989f-d3f5f1b09fe0}.TMContainer00000000000000000002.regtrans-ms  Templates          ntuser.dat.LOG2
+Favorites          NetHood                                                                                       Videos             ntuser.ini
+IdeaProjects       OneDrive                                                                                      WPS\ Cloud\ Files  q.log
+
+infinix@INBook_X1 MINGW64 ~
+$ cd ..
+
+infinix@INBook_X1 MINGW64 /c/Users
+$ cd npg
+bash: cd: npg: No such file or directory
+
+infinix@INBook_X1 MINGW64 /c/Users
+$ cd bin-mahfudz
+bash: cd: bin-mahfudz: No such file or directory
+
+infinix@INBook_X1 MINGW64 /c/Users
+$ cd ..
+
+infinix@INBook_X1 MINGW64 /c
+$ cd bin-mahfudz
+bash: cd: bin-mahfudz: No such file or directory
+
+infinix@INBook_X1 MINGW64 /c
+$ dir
+$Recycle.Bin  BOOTNXT   Documents\ and\ Settings  Intel     Program\ Files         ProgramData  Riot\ Games  System\ Volume\ Information  Windows  hiberfil.sys  pagefile.sys  swapfile.sys
+Android       Customer  DumpStack.log.tmp         PerfLogs  Program\ Files\ (x86)  Recovery     SMT          Users                        bootmgr  inetpub       recycler
+
+infinix@INBook_X1 MINGW64 /c
+$ cd users
+
+infinix@INBook_X1 MINGW64 /c/users
+$ cd infinix
+
+infinix@INBook_X1 MINGW64 /c/users/infinix
+$ cd bin-mahfudz
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz (main)
+$ cd bin_mahfudz_backend
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ chmod +x backup.sh
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ source .env
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ ./backup.sh
+mkdir: cannot create directory ‘/home’: Permission denied
+### Starting Docker Application Backup ###
+Target Database:  on container postgres_db
+Target Storage Paths: main_service_uploads main_service_videos order_service_uploads
+Output file: /home/infinix/backups/full_backup_20251210_095626.tar.gz
+----------------------------------------
+1/2: Backing up PostgreSQL database...
+ERROR: POSTGRES_USER environment variable is not set. Please source your .env file or set variables.
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ ^C
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ chmod +x backup.sh
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ source .env
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ ./backup.sh
+mkdir: cannot create directory ‘/backups’: Permission denied
+### Starting Docker Application Backup ###
+Target Database:  on container postgres_db
+Target Storage Paths: main_service_uploads main_service_videos order_service_uploads
+Output file: /backups/infinix/full_backup_20251210_095849.tar.gz
+----------------------------------------
+1/2: Backing up PostgreSQL database...
+ERROR: POSTGRES_USER environment variable is not set. Please source your .env file or set variables.
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ chmod +x backup.sh
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ source .env
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ ./backup.sh
+### Starting Docker Application Backup ###
+Target Database:  on container postgres_db
+Target Storage Paths: main_service_uploads main_service_videos order_service_uploads
+Output file: ./backups/full_backup_20251210_100006.tar.gz
+----------------------------------------
+1/2: Backing up PostgreSQL database...
+ERROR: POSTGRES_USER environment variable is not set. Please source your .env file or set variables.
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ ^C
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ ^C
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ chmod +x backup.sh
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ source .env
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ ./backup.sh
+time="2025-12-10T10:03:00+07:00" level=warning msg="C:\\users\\infinix\\bin-mahfudz\\bin_mahfudz_backend\\docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+unknown flag: --service-ports
+time="2025-12-10T10:03:01+07:00" level=warning msg="C:\\users\\infinix\\bin-mahfudz\\bin_mahfudz_backend\\docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+unknown flag: --service-ports
+### Starting Docker Application Backup ###
+Target Database:  on container postgres_db
+Target Storage Paths: main_service_uploads main_service_videos order_service_uploads
+Output file: ./backups/full_backup_20251210_100302.tar.gz
+----------------------------------------
+1/2: Backing up PostgreSQL database...
+ERROR: POSTGRES_USER environment variable is not set. Please source your .env file or set variables.
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ ^C
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ chmod +x backup.sh
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ source .env
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ ./backup.sh
+### Starting Docker Application Backup ###
+Target Database: appdb on container postgres_db
+Target Storage Paths: main_service_uploads main_service_videos order_service_uploads
+Output file: ./backups/full_backup_20251210_100543.tar.gz
+----------------------------------------
+1/2: Backing up PostgreSQL database...
+PostgreSQL dump successful: db_dump_20251210_100543.sql
+2/2: Archiving database dump and application storage volumes...
+db_dump_20251210_100543.sql
+tar: main_service_uploads: Cannot stat: No such file or directory
+tar: main_service_videos: Cannot stat: No such file or directory
+tar: order_service_uploads: Cannot stat: No such file or directory
+tar: Exiting with failure status due to previous errors
+ERROR: Archiving failed. Check permissions and paths.
+----------------------------------------
+Backup complete! File size: 4.0K
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ ^C
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ chmod +x backup.sh
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ source .env
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ ./backup.sh
+### Starting Docker Application Backup ###
+Target Database: appdb on container postgres_db
+Target Storage Paths: ./main_service_uploads ./main_service_videos ./order_service_uploads
+Output file: ./backups/full_backup_20251210_100855.tar.gz
+----------------------------------------
+1/2: Backing up PostgreSQL database...
+PostgreSQL dump successful: db_dump_20251210_100855.sql
+2/2: Archiving database dump and application storage volumes...
+db_dump_20251210_100855.sql
+tar: ./main_service_uploads: Cannot stat: No such file or directory
+tar: ./main_service_videos: Cannot stat: No such file or directory
+tar: ./order_service_uploads: Cannot stat: No such file or directory
+tar: Exiting with failure status due to previous errors
+ERROR: Archiving failed. Check permissions and paths.
+----------------------------------------
+Backup complete! File size: 4.0K
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ chmod +x backup.sh
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ source .env
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ ./backup.sh
+### Starting Docker Application Backup ###
+Target Database: appdb on container postgres_db
+Target Storage Paths: main_service_uploads main_service_videos order_service_uploads
+Output file: ./backups/full_backup_20251210_101007.tar.gz
+----------------------------------------
+1/2: Backing up PostgreSQL database...
+PostgreSQL dump successful: db_dump_20251210_101007.sql
+2/2: Archiving database dump and application storage volumes...
+db_dump_20251210_101007.sql
+tar: main_service_uploads: Cannot stat: No such file or directory
+tar: main_service_videos: Cannot stat: No such file or directory
+tar: order_service_uploads: Cannot stat: No such file or directory
+tar: Exiting with failure status due to previous errors
+ERROR: Archiving failed. Check permissions and paths.
+----------------------------------------
+Backup complete! File size: 4.0K
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$  eval $(sed 's/^/export /' .env)
+declare -x ACLOCAL_PATH="/mingw64/share/aclocal:/usr/share/aclocal"
+declare -x ALLUSERSPROFILE="C:\\ProgramData"
+declare -x APPDATA="C:\\Users\\infinix\\AppData\\Roaming"
+declare -x COMMONPROGRAMFILES="C:\\Program Files\\Common Files"
+declare -x COMPUTERNAME="INBOOK_X1"
+declare -x COMSPEC="C:\\WINDOWS\\system32\\cmd.exe"
+declare -x CONFIG_SITE="/etc/config.site"
+declare -x CommonProgramW6432="C:\\Program Files\\Common Files"
+declare -x DISPLAY="needs-to-be-defined"
+declare -x DriverData="C:\\Windows\\System32\\Drivers\\DriverData"
+declare -x EFC_7268_1262719628="1"
+declare -x EFC_7268_1592913036="1"
+declare -x EFC_7268_2283032206="1"
+declare -x EFC_7268_2775293581="1"
+declare -x EFC_7268_3789132940="1"
+declare -x EXEPATH="C:\\Program Files\\Git"
+declare -x FPS_BROWSER_APP_PROFILE_STRING="Internet Explorer"
+declare -x FPS_BROWSER_USER_PROFILE_STRING="Default"
+declare -x GOPATH="C:\\Users\\infinix\\go"
+declare -x HOME="/c/Users/infinix"
+declare -x HOMEDRIVE="C:"
+declare -x HOMEPATH="\\Users\\infinix"
+declare -x HOSTNAME="INBook_X1"
+declare -x INFOPATH="/mingw64/local/info:/mingw64/share/info:/usr/local/info:/usr/share/info:/usr/info:/share/info"
+declare -x JAVA_HOME="C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.16.8-hotspot"
+declare -x LC_CTYPE="en_US.UTF-8"
+declare -x LOCALAPPDATA="C:\\Users\\infinix\\AppData\\Local"
+declare -x LOGONSERVER="\\\\INBOOK_X1"
+declare -x MANPATH="/mingw64/local/man:/mingw64/share/man:/usr/local/man:/usr/share/man:/usr/man:/share/man"
+declare -x MINGW_CHOST="x86_64-w64-mingw32"
+declare -x MINGW_PACKAGE_PREFIX="mingw-w64-x86_64"
+declare -x MINGW_PREFIX="/mingw64"
+declare -x MSYSTEM="MINGW64"
+declare -x MSYSTEM_CARCH="x86_64"
+declare -x MSYSTEM_CHOST="x86_64-w64-mingw32"
+declare -x MSYSTEM_PREFIX="/mingw64"
+declare -x NUMBER_OF_PROCESSORS="8"
+declare -x OLDPWD="/c/users/infinix/bin-mahfudz"
+declare -x ORIGINAL_PATH="/mingw64/bin:/usr/bin:/c/Users/infinix/bin:/c/Program Files/Eclipse Adoptium/jdk-17.0.16.8-hotspot/bin:/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/c/WINDOWS/system32:/c/WINDOWS:/c/WINDOWS/System32/Wbem:/c/WINDOWS/System32/WindowsPowerShell/v1.0:/c/WINDOWS/System32/OpenSSH:/cmd:/c/Users/infinix/flutter/bin:/c/Android/cmdline-tools/latest/bin/sdkmanager.bat:/c/Program Files/Java/jdk-24.0.2:/c/Android/build-tools/34.0.0:/c/Android/platform-tools:/c/Android/cmdline-tools/latest/bin:/c/Users/infinix/AppData/Local/Android/sdk/platform-tools:/c/Program Files/Docker/Docker/resources/bin:/c/Program Files/Go/bin:/c/Users/infinix/AppData/Local/Pub/Cache/bin:/c/Program Files/nodejs:/c/Users/infinix/AppData/Local/Programs/Python/Python313/Scripts:/c/Users/infinix/AppData/Local/Programs/Python/Python313:/c/Users/infinix/AppData/Local/Microsoft/WindowsApps:/c/Users/infinix/AppData/Local/Programs/Microsoft VS Code/bin:/c/Users/infinix/go/bin:/c/Program Files/JetBrains/IntelliJ IDEA 2025.2.2/bin:/c/Users/infinix/AppData/Local/Programs/MiKTeX/miktex/bin/x64:/c/Users/infinix/AppData/Local/Pub/Cache/bin:/c/Users/infinix/AppData/Roaming/npm:/c/Users/infinix/AppData/Local/Programs/Antigravity/bin"
+declare -x ORIGINAL_TEMP="/tmp"
+declare -x ORIGINAL_TMP="/tmp"
+declare -x OS="Windows_NT"
+declare -x OneDrive="C:\\Users\\infinix\\OneDrive"
+declare -x PATH="/c/Users/infinix/bin:/mingw64/bin:/usr/local/bin:/usr/bin:/bin:/mingw64/bin:/usr/bin:/c/Users/infinix/bin:/c/Program Files/Eclipse Adoptium/jdk-17.0.16.8-hotspot/bin:/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/c/WINDOWS/system32:/c/WINDOWS:/c/WINDOWS/System32/Wbem:/c/WINDOWS/System32/WindowsPowerShell/v1.0:/c/WINDOWS/System32/OpenSSH:/cmd:/c/Users/infinix/flutter/bin:/c/Android/cmdline-tools/latest/bin/sdkmanager.bat:/c/Program Files/Java/jdk-24.0.2:/c/Android/build-tools/34.0.0:/c/Android/platform-tools:/c/Android/cmdline-tools/latest/bin:/c/Users/infinix/AppData/Local/Android/sdk/platform-tools:/c/Program Files/Docker/Docker/resources/bin:/c/Program Files/Go/bin:/c/Users/infinix/AppData/Local/Pub/Cache/bin:/c/Program Files/nodejs:/c/Users/infinix/AppData/Local/Programs/Python/Python313/Scripts:/c/Users/infinix/AppData/Local/Programs/Python/Python313:/c/Users/infinix/AppData/Local/Microsoft/WindowsApps:/c/Users/infinix/AppData/Local/Programs/Microsoft VS Code/bin:/c/Users/infinix/go/bin:/c/Program Files/JetBrains/IntelliJ IDEA 2025.2.2/bin:/c/Users/infinix/AppData/Local/Programs/MiKTeX/miktex/bin/x64:/c/Users/infinix/AppData/Local/Pub/Cache/bin:/c/Users/infinix/AppData/Roaming/npm:/c/Users/infinix/AppData/Local/Programs/Antigravity/bin:/usr/bin/vendor_perl:/usr/bin/core_perl"
+declare -x PATHEXT=".COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC"
+declare -x PKG_CONFIG_PATH="/mingw64/lib/pkgconfig:/mingw64/share/pkgconfig"
+declare -x PKG_CONFIG_SYSTEM_INCLUDE_PATH="/mingw64/include"
+declare -x PKG_CONFIG_SYSTEM_LIBRARY_PATH="/mingw64/lib"
+declare -x PLINK_PROTOCOL="ssh"
+declare -x PROCESSOR_ARCHITECTURE="AMD64"
+declare -x PROCESSOR_IDENTIFIER="Intel64 Family 6 Model 126 Stepping 5, GenuineIntel"
+declare -x PROCESSOR_LEVEL="6"
+declare -x PROCESSOR_REVISION="7e05"
+declare -x PROGRAMFILES="C:\\Program Files"
+declare -x PS1="\\[\\033]0;\$TITLEPREFIX:\$PWD\\007\\]\\n\\[\\033[32m\\]\\u@\\h \\[\\033[35m\\]\$MSYSTEM \\[\\033[33m\\]\\w\\[\\033[36m\\]\`__git_ps1\`\\[\\033[0m\\]\\n\$ "
+declare -x PSModulePath="C:\\Program Files\\WindowsPowerShell\\Modules;C:\\WINDOWS\\system32\\WindowsPowerShell\\v1.0\\Modules"
+declare -x PUBLIC="C:\\Users\\Public"
+declare -x PWD="/c/users/infinix/bin-mahfudz/bin_mahfudz_backend"
+declare -x ProgramData="C:\\ProgramData"
+declare -x ProgramW6432="C:\\Program Files"
+declare -x SESSIONNAME="Console"
+declare -x SHELL="/usr/bin/bash"
+declare -x SHLVL="1"
+declare -x SSH_ASKPASS="/mingw64/bin/git-askpass.exe"
+declare -x SYSTEMDRIVE="C:"
+declare -x SYSTEMROOT="C:\\WINDOWS"
+declare -x TEMP="/tmp"
+declare -x TERM="xterm"
+declare -x TERM_PROGRAM="mintty"
+declare -x TERM_PROGRAM_VERSION="3.7.8"
+declare -x TMP="/tmp"
+declare -x TMPDIR="/tmp"
+declare -x USER
+declare -x USERDOMAIN="INBOOK_X1"
+declare -x USERDOMAIN_ROAMINGPROFILE="INBOOK_X1"
+declare -x USERNAME="infinix"
+declare -x USERPROFILE="C:\\Users\\infinix"
+declare -x WINDIR="C:\\WINDOWS"
+declare -x ZES_ENABLE_SYSMAN="1"
+declare -x __COMPAT_LAYER="DetectorsAppHealth"
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ docker exec -i postgres_db psql -U ${POSTGRES_USER} -d ${POSTGRES_DB} < db_dump_20251210_100855.sql
+bash: db_dump_20251210_100855.sql: No such file or directory
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ docker exec -i postgres_db psql -U ${POSTGRES_USER} -d ${POSTGRES_DB} < db_dump_20251210_100855.sql^C
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ docker exec -i postgres_db psql -U ${POSTGRES_USER} -d ${POSTGRES_DB} < ./backups/db_dump_20251210_100855.sql
+SET
+SET
+SET
+SET
+SET
+ set_config
+------------
+
+(1 row)
+
+SET
+SET
+SET
+SET
+SET
+SET
+ERROR:  relation "accomodations" already exists
+ALTER TABLE
+ERROR:  relation "bank_accounts" already exists
+ALTER TABLE
+ERROR:  relation "comments" already exists
+ALTER TABLE
+ERROR:  relation "contents" already exists
+ALTER TABLE
+ERROR:  relation "contents_id_seq" already exists
+ALTER TABLE
+ALTER SEQUENCE
+ERROR:  relation "infos" already exists
+ALTER TABLE
+ERROR:  relation "itineraries" already exists
+ALTER TABLE
+ERROR:  relation "likes" already exists
+ALTER TABLE
+ERROR:  relation "orders" already exists
+ALTER TABLE
+ERROR:  relation "orders_id_seq" already exists
+ALTER TABLE
+ALTER SEQUENCE
+ERROR:  relation "packages" already exists
+ALTER TABLE
+ERROR:  relation "packages_id_seq" already exists
+ALTER TABLE
+ALTER SEQUENCE
+ERROR:  relation "users" already exists
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ERROR:  insert or update on table "accomodations" violates foreign key constraint "fk_packages_accomodations"
+DETAIL:  Key (package_id)=(1) is not present in table "packages".
+COPY 0
+COPY 0
+COPY 0
+COPY 0
+ERROR:  insert or update on table "itineraries" violates foreign key constraint "fk_packages_itineraries"
+DETAIL:  Key (package_id)=(1) is not present in table "packages".
+COPY 0
+COPY 0
+COPY 1
+ERROR:  duplicate key value violates unique constraint "idx_users_email"
+DETAIL:  Key (email)=(superadmin@binmahfudz.com) already exists.
+CONTEXT:  COPY users, line 1
+ setval
+--------
+      1
+(1 row)
+
+ setval
+--------
+      1
+(1 row)
+
+ setval
+--------
+      1
+(1 row)
+
+ERROR:  multiple primary keys for table "accomodations" are not allowed
+ERROR:  multiple primary keys for table "bank_accounts" are not allowed
+ERROR:  multiple primary keys for table "comments" are not allowed
+ERROR:  multiple primary keys for table "contents" are not allowed
+ERROR:  multiple primary keys for table "infos" are not allowed
+ERROR:  multiple primary keys for table "itineraries" are not allowed
+ERROR:  multiple primary keys for table "likes" are not allowed
+ERROR:  multiple primary keys for table "orders" are not allowed
+ERROR:  multiple primary keys for table "packages" are not allowed
+ERROR:  multiple primary keys for table "users" are not allowed
+ERROR:  relation "idx_contents_deleted_at" already exists
+ERROR:  relation "idx_orders_deleted_at" already exists
+ERROR:  relation "idx_packages_deleted_at" already exists
+ERROR:  relation "idx_users_email" already exists
+ERROR:  constraint "fk_contents_comments" for relation "comments" already exists
+ERROR:  constraint "fk_contents_likes" for relation "likes" already exists
+ERROR:  constraint "fk_orders_infos" for relation "infos" already exists
+ERROR:  constraint "fk_packages_accomodations" for relation "accomodations" already exists
+ERROR:  constraint "fk_packages_bank_accounts" for relation "bank_accounts" already exists
+ERROR:  constraint "fk_packages_itineraries" for relation "itineraries" already exists
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ ^C
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ docker exec -i postgres_db dropdb -U ${POSTGRES_USER} --if-exists ${POSTGRES_DB}
+dropdb: error: database removal failed: ERROR:  database "appdb" is being accessed by other users
+DETAIL:  There are 2 other sessions using the database.
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ ^C
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ docker-compose stop main_service order_service
+time="2025-12-10T10:24:40+07:00" level=warning msg="C:\\users\\infinix\\bin-mahfudz\\bin_mahfudz_backend\\docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+[+] Stopping 2/2
+ ✔ Container main_service   Stopped                                                                                                                                                     0.7s
+ ✔ Container order_service  Stopped                                                                                                                                                     0.5s
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ docker exec -i postgres_db dropdb -U ${POSTGRES_USER} --if-exists ${POSTGRES_DB}
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ docker exec -i postgres_db createdb -U ${POSTGRES_USER} ${POSTGRES_DB}
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ docker exec -i postgres_db psql -U ${POSTGRES_USER} -d ${POSTGRES_DB} < ./backups/db_dump_20251210_100855.sql
+SET
+SET
+SET
+SET
+SET
+ set_config
+------------
+
+(1 row)
+
+SET
+SET
+SET
+SET
+SET
+SET
+CREATE TABLE
+ALTER TABLE
+CREATE TABLE
+ALTER TABLE
+CREATE TABLE
+ALTER TABLE
+CREATE TABLE
+ALTER TABLE
+CREATE SEQUENCE
+ALTER TABLE
+ALTER SEQUENCE
+CREATE TABLE
+ALTER TABLE
+CREATE TABLE
+ALTER TABLE
+CREATE TABLE
+ALTER TABLE
+CREATE TABLE
+ALTER TABLE
+CREATE SEQUENCE
+ALTER TABLE
+ALTER SEQUENCE
+CREATE TABLE
+ALTER TABLE
+CREATE SEQUENCE
+ALTER TABLE
+ALTER SEQUENCE
+CREATE TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+COPY 2
+COPY 0
+COPY 0
+COPY 0
+COPY 0
+COPY 2
+COPY 0
+COPY 0
+COPY 1
+COPY 3
+ setval
+--------
+      1
+(1 row)
+
+ setval
+--------
+      1
+(1 row)
+
+ setval
+--------
+      1
+(1 row)
+
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ ^C
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
+$ docker-compose start main_service order_service
+time="2025-12-10T10:26:13+07:00" level=warning msg="C:\\users\\infinix\\bin-mahfudz\\bin_mahfudz_backend\\docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+[+] Running 3/3
+ ✔ Container postgres_db    Healthy                                                                                                                                                     0.5s
+ ✔ Container main_service   Started                                                                                                                                                     0.6s
+ ✔ Container order_service  Started                                                                                                                                                     0.6s
+
+infinix@INBook_X1 MINGW64 /c/users/infinix/bin-mahfudz/bin_mahfudz_backend (feature-user)
